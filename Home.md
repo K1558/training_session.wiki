@@ -1,8 +1,6 @@
 Welcome to the training_session wiki!
 # moi
 ## moimoi
-*moi
-*moi
-
-
+* moi
+* moi
 *moimoimoimoimoimoimoi
