@@ -1,0 +1,1 @@
+![](https://openclipart.org/image/300px/svg_to_png/169905/dogma.png&disposition=attachment)
