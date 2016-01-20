@@ -10,3 +10,5 @@ Welcome to the training_session wiki!
 | a | b | c | d |
 | a | b | c | d |
 | a | b | c | d |
+
+[tästä toiselle sivulle](tokasivu)
