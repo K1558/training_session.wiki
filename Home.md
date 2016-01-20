@@ -4,4 +4,9 @@ Welcome to the training_session wiki!
 ## moimoi
 * moi
 * moi
-* moimoimoimoimoimoimoi
+
+| eka | toka | kolmas | neljäs |
+|:--:|:--:|:--:|:--:|
+| a | b | c | d |
+| a | b | c | d |
+| a | b | c | d |
