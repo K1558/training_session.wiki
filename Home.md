@@ -1,0 +1,2 @@
+Welcome to the training_session wiki!
+moimoimoimoimoimoimoimoimoimoimoimoi
